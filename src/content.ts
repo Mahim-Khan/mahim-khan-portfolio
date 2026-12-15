@@ -26,6 +26,42 @@ export const projects = [
     linkLabel: "View on Google Play",
   },
   {
+    id: "muslim-corner",
+    name: "Muslim Corner",
+    category: "Lifestyle · Published Flutter app",
+    description:
+      "A daily companion for prayer times, worship tracking, and Zakat calculations.",
+    role: "Lead Engineer · AgileCrafts LTD",
+    tags: ["Flutter", "Firebase", "PHP", "MySQL"],
+    overview:
+      "A Flutter application that brings prayer schedules, a countdown to the next prayer, worship tracking, and a Zakat calculator into one daily experience. Account sign-in lets people save and manage their calculation history across devices.",
+    contributions: [
+      "Led mobile application engineering from design through release on Google Play.",
+      "Delivered Flutter experiences for daily religious practices, prayer schedules, and Zakat workflows.",
+      "Worked with Flutter, Firebase, PHP, and MySQL across the application stack.",
+    ],
+    link: "https://play.google.com/store/apps/details?id=com.agilecrafts.muslimcorner",
+    linkLabel: "View on Google Play",
+  },
+  {
+    id: "allah-names",
+    name: "Memorizing 99 Names of Allah",
+    category: "Education · Published Flutter app",
+    description:
+      "An approachable way to learn, practice, and remember the 99 Names of Allah.",
+    role: "Lead Engineer · AgileCrafts LTD",
+    tags: ["Flutter", "Dart", "Localization"],
+    overview:
+      "A learning app for exploring the 99 Names of Allah through name details, meanings, and multiple audio voices. Dedicated practice and self-assessment flows support recall, while localization makes the learning experience available in multiple languages.",
+    contributions: [
+      "Led development and Google Play delivery of the Flutter memorization application.",
+      "Built learning experiences covering names, meanings, audio playback, practice, and self-assessment.",
+      "Delivered a localized mobile experience for learners using different languages.",
+    ],
+    link: "https://play.google.com/store/apps/details?id=com.agilecrafts.memorizing_99_names_of_allah",
+    linkLabel: "View on Google Play",
+  },
+  {
     id: "payments",
     name: "Digital payments",
     category: "Fintech · Full-stack engineering",
@@ -65,7 +101,32 @@ export const projects = [
 
 export type Project = (typeof projects)[number];
 
+export type ShowcaseScreenshot = {
+  src: string;
+  thumbnail: string;
+  fullSize: string;
+  title: string;
+  alt: string;
+  credit: string;
+  source: string;
+  width: number;
+  height: number;
+};
+
+export type ProjectShowcase = {
+  features: readonly { title: string; detail: string }[];
+  screenshots: readonly ShowcaseScreenshot[];
+  sources: readonly { label: string; url: string }[];
+};
+
 export const onubotShowcase = {
+  sources: [
+    { label: "AnchorBlock", url: "https://www.anchorblock.ai/#products" },
+    {
+      label: "Google Play",
+      url: "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
+    },
+  ],
   features: [
     {
       title: "English & Bangla",
@@ -159,6 +220,134 @@ export const onubotShowcase = {
     },
   ],
 } as const;
+
+function storeScreen(
+  projectId: string,
+  number: number,
+  title: string,
+  alt: string,
+  appId: string,
+): ShowcaseScreenshot {
+  return {
+    src: `/projects/${projectId}/screen-${number}.webp`,
+    thumbnail: `/projects/${projectId}/screen-${number}-thumb.webp`,
+    fullSize: `/projects/${projectId}/screen-${number}.webp`,
+    title,
+    alt,
+    credit: "Published screenshot · Google Play",
+    source: `https://play.google.com/store/apps/details?id=${appId}`,
+    width: 864,
+    height: 1920,
+  };
+}
+
+export const projectShowcases: Partial<Record<Project["id"], ProjectShowcase>> =
+  {
+    onubot: onubotShowcase,
+    "muslim-corner": {
+      sources: [
+        {
+          label: "Google Play",
+          url: "https://play.google.com/store/apps/details?id=com.agilecrafts.muslimcorner",
+        },
+      ],
+      features: [
+        {
+          title: "Prayer dashboard",
+          detail:
+            "Prayer timings, the next-prayer countdown, and daily worship tracking.",
+        },
+        {
+          title: "Zakat calculator",
+          detail:
+            "Calculate contributions and manage saved calculation history.",
+        },
+        {
+          title: "Account sync",
+          detail: "Sign in to keep Zakat records available across devices.",
+        },
+        {
+          title: "Daily companion",
+          detail:
+            "Prayer-time widgets and a central view of everyday religious practices.",
+        },
+      ],
+      screenshots: [
+        storeScreen(
+          "muslim-corner",
+          2,
+          "Your daily dashboard",
+          "Muslim Corner’s published prayer dashboard with Salat tracking and Zakat tools",
+          "com.agilecrafts.muslimcorner",
+        ),
+        storeScreen(
+          "muslim-corner",
+          3,
+          "Prayer times at a glance",
+          "Muslim Corner’s published Salat schedule with individual prayer times",
+          "com.agilecrafts.muslimcorner",
+        ),
+        storeScreen(
+          "muslim-corner",
+          1,
+          "Welcome to Muslim Corner",
+          "Muslim Corner’s published welcome and onboarding screen",
+          "com.agilecrafts.muslimcorner",
+        ),
+      ],
+    },
+    "allah-names": {
+      sources: [
+        {
+          label: "Google Play",
+          url: "https://play.google.com/store/apps/details?id=com.agilecrafts.memorizing_99_names_of_allah",
+        },
+      ],
+      features: [
+        {
+          title: "Names & meanings",
+          detail: "Explore detailed name pages and their meanings.",
+        },
+        {
+          title: "Audio learning",
+          detail: "Listen to the names with a choice of multiple voices.",
+        },
+        {
+          title: "Practice & self-assessment",
+          detail:
+            "Practice names or meanings, then check recall with dedicated tests.",
+        },
+        {
+          title: "Multiple languages",
+          detail:
+            "Localized experiences, including Bangla, Hindi, English, and Urdu.",
+        },
+      ],
+      screenshots: [
+        storeScreen(
+          "allah-names",
+          2,
+          "Continue learning",
+          "Published 99 Names of Allah dashboard with learning, practice, and test options",
+          "com.agilecrafts.memorizing_99_names_of_allah",
+        ),
+        storeScreen(
+          "allah-names",
+          3,
+          "Learn in your language",
+          "Published 99 Names of Allah language selector showing Bangla, Hindi, English, and Urdu",
+          "com.agilecrafts.memorizing_99_names_of_allah",
+        ),
+        storeScreen(
+          "allah-names",
+          1,
+          "A focused learning experience",
+          "Published 99 Names of Allah welcome screen",
+          "com.agilecrafts.memorizing_99_names_of_allah",
+        ),
+      ],
+    },
+  };
 
 export const expertise = [
   {

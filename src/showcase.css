@@ -138,6 +138,128 @@
   height: 280px;
 }
 
+.published-app-visual {
+  position: relative;
+  height: 320px;
+  overflow: hidden;
+  isolation: isolate;
+  background: #dfede6;
+}
+
+.published-app-visual::before {
+  content: "";
+  position: absolute;
+  width: 330px;
+  height: 330px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid #bbd5c8;
+  border-radius: 50%;
+  z-index: -1;
+}
+
+.app-visual-allah-names {
+  background: #e1edef;
+}
+
+.app-visual-allah-names::before {
+  border-color: #bbd4d6;
+}
+
+.published-app-label,
+.published-app-caption {
+  position: absolute;
+  z-index: 2;
+  left: 20px;
+  font-size: 7px;
+  letter-spacing: 1.3px;
+  color: #50786a;
+  font-weight: 600;
+}
+
+.published-app-label {
+  top: 17px;
+}
+
+.published-app-caption {
+  bottom: 14px;
+  font-size: 6px;
+  letter-spacing: 1px;
+}
+
+.published-app-screens {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  display: flex;
+  align-items: center;
+  gap: 23px;
+  height: 247px;
+  transform: translate(-50%, -50%);
+}
+
+.published-app-screens > img {
+  display: block;
+  height: 100%;
+  width: auto;
+  max-width: none;
+  border: 5px solid #fcfffe;
+  border-radius: 15px;
+  object-fit: contain;
+  background: white;
+  box-shadow: 5px 12px 22px #31574724;
+}
+
+.published-app-screens > img:first-child {
+  transform: rotate(-7deg) translateY(-4px);
+}
+
+.published-app-screens > img:last-child {
+  transform: rotate(7deg) translateY(8px);
+}
+
+.project-muslim-corner .project-title,
+.project-allah-names .project-title {
+  min-height: 52px;
+}
+
+.project-allah-names .project-title h3 {
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.published-role {
+  display: block;
+  margin: 0 0 11px;
+  color: #836f90;
+  font-size: 10px;
+}
+
+.published-project-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.published-project-links > button {
+  min-height: 44px;
+  padding: 0;
+  background: transparent;
+  font-size: 11px;
+}
+
+.published-project-links > a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 44px;
+  color: #80698f;
+  font-size: 10px;
+}
+
 .onubot-dialog {
   width: min(820px, calc(100% - 32px));
 }

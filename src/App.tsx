@@ -30,8 +30,14 @@ import {
   X,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import { expertise, onubotShowcase, profile, projects } from "./content";
-import type { Project } from "./content";
+import {
+  expertise,
+  onubotShowcase,
+  profile,
+  projects,
+  projectShowcases,
+} from "./content";
+import type { Project, ShowcaseScreenshot } from "./content";
 
 function Mark({ small = false }: { small?: boolean }) {
   return (
@@ -173,18 +179,24 @@ function HealthcareVisual() {
   );
 }
 
-function OnubotGallery() {
+function ProjectGallery({
+  name,
+  screenshots,
+}: {
+  name: string;
+  screenshots: readonly ShowcaseScreenshot[];
+}) {
   const [selected, setSelected] = useState(0);
-  const screenshot = onubotShowcase.screenshots[selected];
+  const screenshot = screenshots[selected];
   return (
     <section
       className="screenshot-gallery"
-      aria-label="Onubot product screenshots"
+      aria-label={`${name} product screenshots`}
     >
       <div className="gallery-heading">
         <span className="eyebrow">A CLOSER LOOK</span>
         <span>
-          {selected + 1} / {onubotShowcase.screenshots.length}
+          {selected + 1} / {screenshots.length}
         </span>
       </div>
       <div
@@ -217,7 +229,7 @@ function OnubotGallery() {
         </a>
       </div>
       <div className="screenshot-thumbnails" aria-label="Choose a screenshot">
-        {onubotShowcase.screenshots.map((image, index) => (
+        {screenshots.map((image, index) => (
           <button
             key={image.src}
             className={selected === index ? "is-selected" : ""}
@@ -237,6 +249,30 @@ function OnubotGallery() {
         ))}
       </div>
     </section>
+  );
+}
+
+function PublishedAppVisual({ project }: { project: Project }) {
+  const showcase = projectShowcases[project.id];
+  if (!showcase) return null;
+  return (
+    <div className={`published-app-visual app-visual-${project.id}`}>
+      <span className="published-app-label">PUBLISHED ON GOOGLE PLAY</span>
+      <div className="published-app-screens">
+        {showcase.screenshots.slice(0, 2).map((image) => (
+          <img
+            key={image.src}
+            src={image.thumbnail}
+            alt={image.alt}
+            width={image.width}
+            height={image.height}
+            loading="lazy"
+            decoding="async"
+          />
+        ))}
+      </div>
+      <span className="published-app-caption">FLUTTER / LEAD ENGINEER</span>
+    </div>
   );
 }
 
@@ -331,6 +367,7 @@ function ProjectModal({
 }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const closeButton = useRef<HTMLButtonElement>(null);
+  const showcase = projectShowcases[project.id];
   useEffect(() => {
     const element = dialog.current;
     element?.showModal();
@@ -345,7 +382,7 @@ function ProjectModal({
   return (
     <dialog
       ref={dialog}
-      className={`project-dialog ${project.id === "onubot" ? "onubot-dialog" : ""}`}
+      className={`project-dialog ${showcase ? "onubot-dialog" : ""}`}
       aria-labelledby="project-dialog-title"
       onCancel={close}
       onClick={(event) => {
@@ -365,14 +402,17 @@ function ProjectModal({
         <h2 id="project-dialog-title">{project.name}</h2>
         <p className="dialog-role">{project.role}</p>
         <p className="dialog-overview">{project.overview}</p>
-        {project.id === "onubot" && (
+        {showcase && (
           <>
-            <OnubotGallery />
+            <ProjectGallery
+              name={project.name}
+              screenshots={showcase.screenshots}
+            />
             <div
               className="product-feature-grid"
-              aria-label="Onubot product capabilities"
+              aria-label={`${project.name} product capabilities`}
             >
-              {onubotShowcase.features.map((feature) => (
+              {showcase.features.map((feature) => (
                 <div key={feature.title}>
                   <strong>{feature.title}</strong>
                   <p>{feature.detail}</p>
@@ -381,17 +421,14 @@ function ProjectModal({
             </div>
             <p className="product-sources">
               Product details and published screens:{" "}
-              <a
-                href="https://www.anchorblock.ai/#products"
-                target="_blank"
-                rel="noreferrer"
-              >
-                AnchorBlock
-              </a>{" "}
-              and{" "}
-              <a href={project.link} target="_blank" rel="noreferrer">
-                Google Play
-              </a>
+              {showcase.sources.map((source, index) => (
+                <span key={source.url}>
+                  {index > 0 && " and "}
+                  <a href={source.url} target="_blank" rel="noreferrer">
+                    {source.label}
+                  </a>
+                </span>
+              ))}
               .
             </p>
           </>
@@ -605,12 +642,13 @@ function App() {
               </h2>
             </div>
             <p>
-              Healthcare, payments, and the systems
-              <br className="desktop-break" /> that keep things moving.
+              Published mobile apps, healthcare, payments,
+              <br className="desktop-break" /> and the systems that connect
+              them.
             </p>
           </div>
           <div className="project-grid">
-            {projects.map((project, index) => (
+            {projects.map((project) => (
               <article
                 className={`project-card project-${project.id}`}
                 key={project.id}
@@ -620,9 +658,12 @@ function App() {
                   aria-label={`Read about ${project.name}`}
                   onClick={() => setActiveProject(project)}
                 >
-                  {index === 0 ? (
+                  {project.id === "onubot" ? (
                     <HealthcareVisual />
-                  ) : index === 1 ? (
+                  ) : project.id === "muslim-corner" ||
+                    project.id === "allah-names" ? (
+                    <PublishedAppVisual project={project} />
+                  ) : project.id === "payments" ? (
                     <PaymentVisual />
                   ) : (
                     <AutomationVisual />
@@ -640,6 +681,10 @@ function App() {
                     <h3>{project.name}</h3>
                     <ArrowUpRight size={21} />
                   </button>
+                  {(project.id === "muslim-corner" ||
+                    project.id === "allah-names") && (
+                    <span className="published-role">{project.role}</span>
+                  )}
                   <p>{project.description}</p>
                   {project.id === "onubot" && (
                     <div className="featured-highlights">
@@ -653,6 +698,22 @@ function App() {
                       <span key={tag}>{tag}</span>
                     ))}
                   </div>
+                  {(project.id === "muslim-corner" ||
+                    project.id === "allah-names") && (
+                    <div className="published-project-links">
+                      <button
+                        className="text-link"
+                        onClick={() => setActiveProject(project)}
+                      >
+                        Explore the app
+                        <ArrowUpRight size={15} />
+                      </button>
+                      <a href={project.link} target="_blank" rel="noreferrer">
+                        Google Play
+                        <ArrowUpRight size={12} />
+                      </a>
+                    </div>
+                  )}
                   {project.id === "onubot" && (
                     <div className="featured-project-links">
                       <button

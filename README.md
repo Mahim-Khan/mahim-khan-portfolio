@@ -63,6 +63,6 @@ See [Vercel's Vite documentation](https://vercel.com/docs/frameworks/frontend/vi
 - `public/mahim-khan.jpg`: portrait, supplied in the CV folder.
 - `index.html`: page title and sharing metadata.
 
-The Onubot showcase uses published product screens from AnchorBlock and Google Play, plus a captured screenshot of AnchorBlock's public Onubot section. The project dialog includes an accessible image selector, full-size image links, and source credits. See `public/projects/onubot/SOURCES.md` for provenance. The payments and automation visuals remain labeled illustrative concepts. Individual contributions and role titles are based on the supplied CV; no client revenue, usage, or performance metrics were invented.
+Onubot, Muslim Corner, and Memorizing 99 Names of Allah each include published product screenshots, an accessible image selector, full-size image links, and source credits. Onubot also includes a captured screenshot of AnchorBlock's public company profile. See the `SOURCES.md` files in each `public/projects/` directory for provenance. The payments and automation visuals remain labeled illustrative concepts. Individual contributions and role titles are based on the supplied CV and confirmed app authorship; no client revenue, usage, or performance metrics were invented.
 
 A 1200×630 PNG sharing card is included as `public/social-card.png`, alongside its editable SVG artwork. The production canonical URL, Open Graph URL, and absolute sharing-image URL are set in `index.html`. Update them if you move to a custom domain.
