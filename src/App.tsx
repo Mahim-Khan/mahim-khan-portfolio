@@ -9,7 +9,6 @@ import {
   Check,
   CheckCheck,
   ChevronRight,
-  CircleCheck,
   Code2,
   Copy,
   Cpu,
@@ -17,7 +16,6 @@ import {
   Download,
   FileText,
   GitBranch,
-  HeartPulse,
   Layers3,
   Mail,
   Menu,
@@ -32,7 +30,7 @@ import {
   X,
 } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
-import { expertise, profile, projects } from "./content";
+import { expertise, onubotShowcase, profile, projects } from "./content";
 import type { Project } from "./content";
 
 function Mark({ small = false }: { small?: boolean }) {
@@ -159,80 +157,86 @@ function SystemCanvas() {
 }
 
 function HealthcareVisual() {
+  const image = onubotShowcase.screenshots[0];
   return (
-    <div className="healthcare-visual" aria-hidden="true">
-      <div className="visual-orbit" />
-      <div className="visual-orbit second" />
-      <div className="floating-prescription">
-        <span className="prescription-icon">
-          <FileText size={17} />
-        </span>
-        <span>
-          Prescription ready<small>Care that stays connected.</small>
-        </span>
-        <CircleCheck size={16} />
-      </div>
-      <div className="phone-shell">
-        <div className="phone-status">
-          <b>9:41</b>
-          <span>••• ▰</span>
-        </div>
-        <div className="phone-top">
-          <span className="onubot-logo">
-            <HeartPulse size={19} />
-          </span>
-          <strong>onubot</strong>
-          <span className="phone-avatar">M</span>
-        </div>
-        <div className="phone-welcome">
-          A little care.
-          <br />
-          <b>A healthier you.</b>
-        </div>
-        <div className="phone-search">
-          <span>How can we help?</span>
-          <Sparkles size={15} />
-        </div>
-        <div className="care-categories">
-          <div>
-            <HeartPulse />
-            <span>Find a doctor</span>
-          </div>
-          <div>
-            <FileText />
-            <span>My records</span>
-          </div>
-        </div>
-        <div className="phone-appointment">
-          <span>
-            <i /> Your care, connected
-          </span>
-          <div>
-            <span className="doctor-icon">
-              <HeartPulse size={23} />
-            </span>
-            <p>
-              Expert care.
-              <br />
-              <b>Closer to you.</b>
-            </p>
-            <ChevronRight size={15} />
-          </div>
-        </div>
-        <div className="phone-bottom">
-          <HeartPulse size={17} />
-          <span />
-          <FileText size={16} />
-          <span />
-          <Sparkles size={16} />
-        </div>
-      </div>
-      <div className="floating-ai">
-        <Sparkles size={17} />
-        <span>Thoughtfully AI-assisted</span>
-      </div>
-      <span className="visual-label">INTERFACE CONCEPT</span>
+    <div className="onubot-visual">
+      <img
+        src={image.src}
+        alt={image.alt}
+        width={image.width}
+        height={image.height}
+        loading="lazy"
+        decoding="async"
+      />
+      <span className="onubot-screen-label">ONUBOT / PRODUCT SCREENS</span>
     </div>
+  );
+}
+
+function OnubotGallery() {
+  const [selected, setSelected] = useState(0);
+  const screenshot = onubotShowcase.screenshots[selected];
+  return (
+    <section
+      className="screenshot-gallery"
+      aria-label="Onubot product screenshots"
+    >
+      <div className="gallery-heading">
+        <span className="eyebrow">A CLOSER LOOK</span>
+        <span>
+          {selected + 1} / {onubotShowcase.screenshots.length}
+        </span>
+      </div>
+      <div
+        className={`screenshot-stage ${screenshot.height > screenshot.width ? "portrait-screen" : ""}`}
+      >
+        <img
+          key={screenshot.src}
+          src={screenshot.src}
+          alt={screenshot.alt}
+          width={screenshot.width}
+          height={screenshot.height}
+          decoding="async"
+        />
+        <a
+          className="screenshot-expand"
+          href={screenshot.fullSize}
+          target="_blank"
+          rel="noreferrer"
+          aria-label={`Open ${screenshot.title} at full size`}
+        >
+          <ArrowUpRight size={16} />
+          <span>Full size</span>
+        </a>
+      </div>
+      <div className="screenshot-caption" aria-live="polite">
+        <strong>{screenshot.title}</strong>
+        <a href={screenshot.source} target="_blank" rel="noreferrer">
+          {screenshot.credit}
+          <ArrowUpRight size={11} />
+        </a>
+      </div>
+      <div className="screenshot-thumbnails" aria-label="Choose a screenshot">
+        {onubotShowcase.screenshots.map((image, index) => (
+          <button
+            key={image.src}
+            className={selected === index ? "is-selected" : ""}
+            onClick={() => setSelected(index)}
+            aria-label={`Show ${image.title}`}
+            aria-pressed={selected === index}
+          >
+            <img
+              src={image.thumbnail}
+              alt=""
+              width={image.width}
+              height={image.height}
+              loading="lazy"
+            />
+            <span>{index + 1}</span>
+          </button>
+        ))}
+      </div>
+    </section>
   );
 }
 
@@ -341,7 +345,7 @@ function ProjectModal({
   return (
     <dialog
       ref={dialog}
-      className="project-dialog"
+      className={`project-dialog ${project.id === "onubot" ? "onubot-dialog" : ""}`}
       aria-labelledby="project-dialog-title"
       onCancel={close}
       onClick={(event) => {
@@ -361,6 +365,37 @@ function ProjectModal({
         <h2 id="project-dialog-title">{project.name}</h2>
         <p className="dialog-role">{project.role}</p>
         <p className="dialog-overview">{project.overview}</p>
+        {project.id === "onubot" && (
+          <>
+            <OnubotGallery />
+            <div
+              className="product-feature-grid"
+              aria-label="Onubot product capabilities"
+            >
+              {onubotShowcase.features.map((feature) => (
+                <div key={feature.title}>
+                  <strong>{feature.title}</strong>
+                  <p>{feature.detail}</p>
+                </div>
+              ))}
+            </div>
+            <p className="product-sources">
+              Product details and published screens:{" "}
+              <a
+                href="https://www.anchorblock.ai/#products"
+                target="_blank"
+                rel="noreferrer"
+              >
+                AnchorBlock
+              </a>{" "}
+              and{" "}
+              <a href={project.link} target="_blank" rel="noreferrer">
+                Google Play
+              </a>
+              .
+            </p>
+          </>
+        )}
         <h3>My contribution</h3>
         <ul>
           {project.contributions.map((item) => (
@@ -606,11 +641,37 @@ function App() {
                     <ArrowUpRight size={21} />
                   </button>
                   <p>{project.description}</p>
+                  {project.id === "onubot" && (
+                    <div className="featured-highlights">
+                      <span>English & Bangla</span>
+                      <span>Medical documents</span>
+                      <span>Doctor consultations</span>
+                    </div>
+                  )}
                   <div className="tags">
                     {project.tags.slice(0, 3).map((tag) => (
                       <span key={tag}>{tag}</span>
                     ))}
                   </div>
+                  {project.id === "onubot" && (
+                    <div className="featured-project-links">
+                      <button
+                        className="text-link"
+                        onClick={() => setActiveProject(project)}
+                      >
+                        View project & screenshots
+                        <ArrowUpRight size={16} />
+                      </button>
+                      <a
+                        href="https://www.anchorblock.ai/#products"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        Featured by AnchorBlock
+                        <ArrowUpRight size={11} />
+                      </a>
+                    </div>
+                  )}
                 </div>
               </article>
             ))}

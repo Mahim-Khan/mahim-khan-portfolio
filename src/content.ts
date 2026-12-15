@@ -12,11 +12,11 @@ export const projects = [
     name: "Onubot",
     category: "Healthcare · Mobile & applied AI",
     description:
-      "Making the journey from finding a doctor to receiving care feel connected.",
+      "Health conversations, medical reports, and consultations — connected in one app.",
     role: "Full-stack Engineer · AnchorBlock",
     tags: ["Flutter", "Firebase", "Genkit", "Gemini", "LiveKit"],
     overview:
-      "An AI-assisted healthcare platform connecting patient and doctor experiences, from discovery and appointment booking to video consultations, prescriptions, and medical-document sharing.",
+      "An AI-assisted healthcare app bringing together English and Bangla health conversations, prescription and report uploads, doctor discovery, appointments, and video consultations. Patient and doctor workflows connect everyday questions, visits, and medical documents in one mobile experience.",
     contributions: [
       "Develop patient and doctor application workflows with Flutter and Riverpod.",
       "Build and integrate backend services using Firebase and TypeScript Cloud Functions.",
@@ -64,6 +64,101 @@ export const projects = [
 ] as const;
 
 export type Project = (typeof projects)[number];
+
+export const onubotShowcase = {
+  features: [
+    {
+      title: "English & Bangla",
+      detail: "Conversational health information in two languages.",
+    },
+    {
+      title: "Reports & prescriptions",
+      detail: "Upload medical documents and understand key details.",
+    },
+    {
+      title: "Connected consultations",
+      detail:
+        "Doctor profiles, appointment queues, video visits, and prescription review.",
+    },
+    {
+      title: "Personalized experience",
+      detail:
+        "Health profiles, light and dark themes, and appointment notifications.",
+    },
+  ],
+  screenshots: [
+    {
+      src: "/projects/onubot/anchorblock-product.webp",
+      thumbnail: "/projects/onubot/anchorblock-product.webp",
+      fullSize: "/projects/onubot/anchorblock-product.png",
+      title: "The connected care experience",
+      alt: "Onubot health assistant, doctor profile, and prescription screens published by AnchorBlock",
+      credit: "AnchorBlock product showcase",
+      source: "https://www.anchorblock.ai/#products",
+      width: 1746,
+      height: 1072,
+    },
+    {
+      src: "/projects/onubot/app-screen-1.webp",
+      thumbnail: "/projects/onubot/app-screen-1-thumb.webp",
+      fullSize: "/projects/onubot/app-screen-1.webp",
+      title: "Meet Onu",
+      alt: "Published Onubot welcome screen showing English and Bangla language selection",
+      credit: "Onubot on Google Play",
+      source:
+        "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
+      width: 1080,
+      height: 1920,
+    },
+    {
+      src: "/projects/onubot/app-screen-2.webp",
+      thumbnail: "/projects/onubot/app-screen-2-thumb.webp",
+      fullSize: "/projects/onubot/app-screen-2.webp",
+      title: "Conversations with Onu",
+      alt: "Published Onubot chat screen with health topics and a message composer",
+      credit: "Onubot on Google Play",
+      source:
+        "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
+      width: 1080,
+      height: 1920,
+    },
+    {
+      src: "/projects/onubot/app-screen-3.webp",
+      thumbnail: "/projects/onubot/app-screen-3-thumb.webp",
+      fullSize: "/projects/onubot/app-screen-3.webp",
+      title: "Medical documents, together",
+      alt: "Published Onubot document library with reports and prescriptions",
+      credit: "Onubot on Google Play",
+      source:
+        "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
+      width: 1080,
+      height: 1920,
+    },
+    {
+      src: "/projects/onubot/app-screen-4.webp",
+      thumbnail: "/projects/onubot/app-screen-4-thumb.webp",
+      fullSize: "/projects/onubot/app-screen-4.webp",
+      title: "Language and appearance",
+      alt: "Published Onubot settings screen with dark mode, text size, and language options",
+      credit: "Onubot on Google Play",
+      source:
+        "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
+      width: 1080,
+      height: 1920,
+    },
+    {
+      src: "/projects/onubot/anchorblock-profile.png",
+      thumbnail: "/projects/onubot/anchorblock-profile.png",
+      fullSize: "/projects/onubot/anchorblock-profile.png",
+      title: "Featured on AnchorBlock",
+      alt: "Captured screenshot of the Onubot project section on AnchorBlock’s public company website",
+      credit: "AnchorBlock company profile · captured December 2026",
+      source: "https://www.anchorblock.ai/#products",
+      width: 958,
+      height: 937,
+    },
+  ],
+} as const;
 
 export const expertise = [
   {
