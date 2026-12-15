@@ -22,7 +22,7 @@ export const projects = [
       "Build and integrate backend services using Firebase and TypeScript Cloud Functions.",
       "Contribute AI-assisted experiences with Genkit and Gemini, alongside video consultation workflows with LiveKit.",
     ],
-    link: "https://play.google.com/store/apps/details, id=com.anchorblock.onubot",
+    link: "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
     linkLabel: "View on Google Play",
   },
   {
@@ -40,7 +40,7 @@ export const projects = [
       "Delivered Flutter experiences for daily religious practices, prayer schedules, and Zakat workflows.",
       "Worked with Flutter, Firebase, PHP, and MySQL across the application stack.",
     ],
-    link: "https://play.google.com/store/apps/details, id=com.agilecrafts.muslimcorner",
+    link: "https://play.google.com/store/apps/details?id=com.agilecrafts.muslimcorner",
     linkLabel: "View on Google Play",
   },
   {
@@ -58,7 +58,7 @@ export const projects = [
       "Built learning experiences covering names, meanings, audio playback, practice, and self-assessment.",
       "Delivered a localized mobile experience for learners using different languages.",
     ],
-    link: "https://play.google.com/store/apps/details, id=com.agilecrafts.memorizing_99_names_of_allah",
+    link: "https://play.google.com/store/apps/details?id=com.agilecrafts.memorizing_99_names_of_allah",
     linkLabel: "View on Google Play",
   },
   {
@@ -124,7 +124,7 @@ export const onubotShowcase = {
     { label: "AnchorBlock", url: "https://www.anchorblock.ai/#products" },
     {
       label: "Google Play",
-      url: "https://play.google.com/store/apps/details, id=com.anchorblock.onubot",
+      url: "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
     },
   ],
   features: [
@@ -167,7 +167,7 @@ export const onubotShowcase = {
       alt: "Published Onubot welcome screen showing English and Bangla language selection",
       credit: "Onubot on Google Play",
       source:
-        "https://play.google.com/store/apps/details, id=com.anchorblock.onubot",
+        "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
       width: 1080,
       height: 1920,
     },
@@ -179,7 +179,7 @@ export const onubotShowcase = {
       alt: "Published Onubot chat screen with health topics and a message composer",
       credit: "Onubot on Google Play",
       source:
-        "https://play.google.com/store/apps/details, id=com.anchorblock.onubot",
+        "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
       width: 1080,
       height: 1920,
     },
@@ -191,7 +191,7 @@ export const onubotShowcase = {
       alt: "Published Onubot document library with reports and prescriptions",
       credit: "Onubot on Google Play",
       source:
-        "https://play.google.com/store/apps/details, id=com.anchorblock.onubot",
+        "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
       width: 1080,
       height: 1920,
     },
@@ -203,7 +203,7 @@ export const onubotShowcase = {
       alt: "Published Onubot settings screen with dark mode, text size, and language options",
       credit: "Onubot on Google Play",
       source:
-        "https://play.google.com/store/apps/details, id=com.anchorblock.onubot",
+        "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
       width: 1080,
       height: 1920,
     },
@@ -235,7 +235,7 @@ function storeScreen(
     title,
     alt,
     credit: "Published screenshot · Google Play",
-    source: `https://play.google.com/store/apps/details, id=${appId}`,
+    source: `https://play.google.com/store/apps/details?id=${appId}`,
     width: 864,
     height: 1920,
   };
@@ -248,7 +248,7 @@ export const projectShowcases: Partial<Record<Project["id"], ProjectShowcase>> =
       sources: [
         {
           label: "Google Play",
-          url: "https://play.google.com/store/apps/details, id=com.agilecrafts.muslimcorner",
+          url: "https://play.google.com/store/apps/details?id=com.agilecrafts.muslimcorner",
         },
       ],
       features: [
@@ -300,7 +300,7 @@ export const projectShowcases: Partial<Record<Project["id"], ProjectShowcase>> =
       sources: [
         {
           label: "Google Play",
-          url: "https://play.google.com/store/apps/details, id=com.agilecrafts.memorizing_99_names_of_allah",
+          url: "https://play.google.com/store/apps/details?id=com.agilecrafts.memorizing_99_names_of_allah",
         },
       ],
       features: [
