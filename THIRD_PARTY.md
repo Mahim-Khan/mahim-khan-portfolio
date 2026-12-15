@@ -28,10 +28,15 @@ endorsement.
   Its source code, personal content, portrait, and project assets were not copied.
 - [Uiverse cards](https://uiverse.io/cards) and
   [buttons](https://uiverse.io/buttons): interaction research. Cards, filters,
-  the language switch, and the connected-system illustration are original
+  and the language switch are original
   implementations for this portfolio; no Uiverse component source is bundled.
 - [Lucide accessibility guidance](https://lucide.dev/how-to/accessibility):
   used to inform icon labeling and control target sizes.
+- [Brittany Chiang](https://brittanychiang.com/),
+  [Lee Robinson](https://leerob.com/), and
+  [Josh W. Comeau](https://www.joshwcomeau.com/): reviewed for direct personal
+  introductions, clear experience descriptions, and readable content. No source
+  code or personal assets were copied.
 
 ## Project screenshots
 

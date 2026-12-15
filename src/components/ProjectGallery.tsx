@@ -15,7 +15,7 @@ export function ProjectGallery({
   return (
     <section
       className="screenshot-gallery"
-      aria-label={`${t(name)} — ${t("Product screenshots")}`}
+      aria-label={`${t(name)}: ${t("Product screenshots")}`}
     >
       <div className="gallery-heading">
         <span className="eyebrow">{t("A CLOSER LOOK")}</span>

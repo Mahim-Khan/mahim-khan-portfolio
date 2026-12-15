@@ -57,7 +57,7 @@ export function ProjectModal({
             />
             <div
               className="product-feature-grid"
-              aria-label={`${t(project.name)} — ${t("Product capabilities")}`}
+              aria-label={`${t(project.name)}: ${t("Product capabilities")}`}
             >
               {showcase.features.map((feature) => (
                 <div key={feature.title}>

@@ -1,9 +1,62 @@
-// English source strings stay next to the UI/content; Bangla copy is maintained here.
-// Product and technology brands retain their published names.
+// Bangla translations. Product and technology brands retain their published names.
 export const bangla: Record<string, string> = {
+  "Prayer schedules, worship tracking, and a Zakat calculator in one Flutter app.":
+    "এক Flutter অ্যাপে নামাজের সময়সূচি, ইবাদতের হিসাব ও যাকাত ক্যালকুলেটর।",
+  "A multilingual Flutter app for learning and practicing the 99 Names of Allah.":
+    "আল্লাহর ৯৯টি নাম শেখা ও অনুশীলনের জন্য একাধিক ভাষায় তৈরি Flutter অ্যাপ।",
+  "Authentication, identity verification, wallets, and transfer workflows for mobile and web.":
+    "মোবাইল ও ওয়েবে অথেনটিকেশন, পরিচয় যাচাই, ওয়ালেট ও ট্রান্সফারের ওয়ার্কফ্লো।",
+  "USSD & mobile automation": "USSD ও মোবাইল অটোমেশন",
+  "Maintenance and monitoring for existing USSD and mobile-app automation services.":
+    "বিদ্যমান USSD ও মোবাইল অ্যাপ অটোমেশন সার্ভিসের রক্ষণাবেক্ষণ ও পর্যবেক্ষণ।",
+  "Onubot product screens": "Onubot অ্যাপের স্ক্রিন",
+  "Welcome screen": "স্বাগত স্ক্রিন",
+  "Mahim Khan | Software Engineer": "মাহিম খান | সফটওয়্যার ইঞ্জিনিয়ার",
+  Experience: "অভিজ্ঞতা",
+  Skills: "দক্ষতা",
+  Contact: "যোগাযোগ",
+  "Software engineer based in Bangladesh": "বাংলাদেশে কর্মরত সফটওয়্যার ইঞ্জিনিয়ার",
+  "Hi, I’m Mahim Khan.": "আমি মাহিম খান।",
+  "I build mobile apps and the systems behind them.":
+    "মোবাইল অ্যাপ ও তার ব্যাকএন্ড সিস্টেম তৈরি করি।",
+  "I work with Flutter, backend services, and applied AI. Over the past 3+ years, I’ve built healthcare, education, and payment software, from mobile screens to production services.":
+    "Flutter, ব্যাকএন্ড সার্ভিস ও অ্যাপ্লাইড AI নিয়ে কাজ করি। গত ৩ বছরের বেশি সময়ে স্বাস্থ্যসেবা, শিক্ষা ও পেমেন্ট সফটওয়্যার তৈরিতে কাজ করেছি। মোবাইল ইন্টারফেস থেকে প্রোডাকশন সার্ভিস পর্যন্ত আমার কাজের পরিধি।",
+  "View my work": "আমার কাজ দেখুন",
+  "Currently at": "বর্তমানে কাজ করছি",
+  "Full-stack Software Engineer": "ফুল-স্ট্যাক সফটওয়্যার ইঞ্জিনিয়ার",
+  "Selected projects": "নির্বাচিত প্রজেক্ট",
+  "Published apps and platforms I’ve worked on.":
+    "আমার কাজ করা প্রকাশিত অ্যাপ ও প্ল্যাটফর্ম।",
+  "About & experience": "পরিচিতি ও অভিজ্ঞতা",
+  "My work spans mobile development, backend integrations, and software testing. At AnchorBlock, I work on Onubot’s patient and doctor workflows, cloud services, and AI features.":
+    "মোবাইল ডেভেলপমেন্ট, ব্যাকএন্ড ইন্টিগ্রেশন ও সফটওয়্যার টেস্টিং নিয়ে কাজ করি। AnchorBlock-এ Onubot-এর রোগী ও ডাক্তারের ওয়ার্কফ্লো, ক্লাউড সার্ভিস ও AI ফিচারে কাজ করছি।",
+  "Previously at AgileCrafts, I led development of Muslim Corner and Memorizing 99 Names of Allah, both published on Google Play.":
+    "এর আগে AgileCrafts-এ Muslim Corner ও Memorizing 99 Names of Allah অ্যাপ দুটির ডেভেলপমেন্টে নেতৃত্ব দিয়েছি। দুটি অ্যাপই Google Play-তে প্রকাশিত।",
+  "November 2025 to present": "নভেম্বর ২০২৫ থেকে বর্তমান",
+  "March 2023 to April 2025": "মার্চ ২০২৩ থেকে এপ্রিল ২০২৫",
+  "Flutter application workflows, TypeScript cloud services, and AI-assisted healthcare features.":
+    "Flutter অ্যাপের ওয়ার্কফ্লো, TypeScript ক্লাউড সার্ভিস ও AI-সহায়ক স্বাস্থ্যসেবা ফিচার।",
+  "Mobile app development with Flutter, Firebase, PHP, and MySQL. Led delivery of two published Android apps.":
+    "Flutter, Firebase, PHP ও MySQL দিয়ে মোবাইল অ্যাপ ডেভেলপমেন্ট। প্রকাশিত দুটি Android অ্যাপের ডেলিভারিতে নেতৃত্ব দিয়েছি।",
+  "Technical skills": "কারিগরি দক্ষতা",
+  "The areas I work in and the tools I use.":
+    "যেসব বিষয়ে কাজ করি ও যেসব টুল ব্যবহার করি।",
+  "Tools & technologies": "টুল ও টেকনোলজি",
+  "Get in touch": "যোগাযোগ করুন",
+  "For engineering roles, project work, or a conversation about something you’re building.":
+    "ইঞ্জিনিয়ারিংয়ের কাজের সুযোগ, প্রজেক্ট বা আপনার তৈরি করা কোনো সফটওয়্যার নিয়ে কথা বলতে যোগাযোগ করুন।",
+  "Select the email address above to copy it, or click it to open your email app.":
+    "কপি করতে ওপরের ইমেইল ঠিকানাটি সিলেক্ট করুন, অথবা ক্লিক করে আপনার ইমেইল অ্যাপ খুলুন।",
+  "Project details": "প্রজেক্টের বিস্তারিত",
+  "A healthcare app with AI chat, medical documents, appointments, and video consultations.":
+    "AI চ্যাট, মেডিকেল ডকুমেন্ট, অ্যাপয়েন্টমেন্ট ও ভিডিও কনসালটেশনের স্বাস্থ্যসেবা অ্যাপ।",
+  "Flutter applications with Riverpod and BLoC, efficient widget rebuilds, and Dart isolates. React and Next.js for web interfaces.":
+    "Riverpod, BLoC, প্রয়োজনমতো উইজেট রিবিল্ড ও Dart isolates দিয়ে Flutter অ্যাপ তৈরি। ওয়েব ইন্টারফেসে React ও Next.js।",
+  "Gemini and DeepSeek routing, Genkit chat streaming, conversation context, and sensitive-data masking. LangSmith evaluation and Langfuse monitoring.":
+    "Gemini ও DeepSeek মডেল রাউটিং, Genkit চ্যাট স্ট্রিমিং, কথোপকথনের কনটেক্সট ও সংবেদনশীল তথ্য আড়াল করা। LangSmith দিয়ে মূল্যায়ন ও Langfuse দিয়ে পর্যবেক্ষণ।",
+  "TypeScript cloud functions, Django and Node.js APIs, JWT authentication, and WebSockets. PostgreSQL transactions, Redis caching, and AWS containers.":
+    "TypeScript ক্লাউড ফাংশন, Django ও Node.js API, JWT অথেনটিকেশন ও WebSockets। PostgreSQL ট্রানজ্যাকশন, Redis ক্যাশিং ও AWS কনটেইনার।",
   "Mahim Khan": "মাহিম খান",
-  "Mahim Khan — Full-stack Engineer & Applied AI":
-    "মাহিম খান — ফুল-স্ট্যাক ইঞ্জিনিয়ার ও অ্যাপ্লাইড AI",
   "Mahim Khan’s portfolio: published Flutter apps, full-stack engineering, applied AI, and the systems behind them.":
     "মাহিম খানের পোর্টফোলিও: প্রকাশিত Flutter অ্যাপ, ফুল-স্ট্যাক ইঞ্জিনিয়ারিং, অ্যাপ্লাইড AI ও সফটওয়্যার আর্কিটেকচার।",
   "Website language": "ওয়েবসাইটের ভাষা",
@@ -14,74 +67,17 @@ export const bangla: Record<string, string> = {
   "Open navigation": "মেনু খুলুন",
   "Close navigation": "মেনু বন্ধ করুন",
   Work: "প্রজেক্ট",
-  Expertise: "দক্ষতা",
-  About: "পরিচিতি",
-  "Let’s talk": "কথা বলি",
-  "Software engineer · Bangladesh": "সফটওয়্যার ইঞ্জিনিয়ার · বাংলাদেশ",
-  "FULL-STACK ENGINEER & APPLIED AI": "ফুল-স্ট্যাক ইঞ্জিনিয়ারিং ও অ্যাপ্লাইড AI",
-  "Thoughtful apps.": "যত্নে গড়া অ্যাপ।",
-  "Connected systems.": "সংযুক্ত সিস্টেম।",
-  "Useful AI.": "কাজের AI।",
-  "I build Flutter apps, full-stack products, and AI experiences — from architecture to production. 3+ years turning product requirements into working software.":
-    "আর্কিটেকচার থেকে প্রোডাকশন—Flutter অ্যাপ, ফুল-স্ট্যাক প্রোডাক্ট ও AI ফিচার তৈরি করি। ৩ বছরের বেশি সময় ধরে প্রোডাক্টের চাহিদাকে কার্যকর সফটওয়্যারে রূপ দিচ্ছি।",
-  "Explore my work": "আমার কাজ দেখুন",
   "Download CV": "CV ডাউনলোড (ইংরেজি)",
   "Download my CV": "আমার CV ডাউনলোড (ইংরেজি)",
-  "Currently building at": "বর্তমানে কাজ করছি",
-  "A little of how I think": "আমার কাজের ভাবনা",
-  "FROM INTERFACE TO INFRASTRUCTURE": "ইন্টারফেস থেকে ইনফ্রাস্ট্রাকচার",
-  "THOUGHTFUL AT EVERY LAYER": "প্রতিটি স্তরে মনোযোগ",
   "Mobile & web": "মোবাইল ও ওয়েব",
   "Applied AI": "অ্যাপ্লাইড AI",
-  "Connected systems": "সংযুক্ত সিস্টেম",
-  "Production delivery": "প্রোডাকশনে ডেলিভারি",
-  "Explore my engineering stack": "আমার ইঞ্জিনিয়ারিং স্ট্যাক ঘুরে দেখুন",
-  "THE CONNECTED PRODUCT": "একসঙ্গে কাজ করে যে প্রোডাক্ট",
-  "A useful idea.": "একটি কাজের ভাবনা।",
-  "Built into something real.": "যা বাস্তবে রূপ পায়।",
-  "Good software connects the dots.": "ভালো সফটওয়্যার সব অংশকে যুক্ত করে।",
-  "Select a layer to explore": "বিস্তারিত জানতে একটি স্তর বেছে নিন",
-  Interface: "ইন্টারফেস",
-  Intelligence: "ইন্টেলিজেন্স",
-  Services: "সার্ভিস",
-  Infrastructure: "অবকাঠামো",
-  "Start with the person.": "ব্যবহারকারীর প্রয়োজন দিয়ে শুরু।",
-  "Flutter experiences with clean architecture, predictable state, and responsive interactions.":
-    "ক্লিন আর্কিটেকচার, সুসংগঠিত স্টেট ও দ্রুত সাড়া দেয় এমন Flutter ইন্টারফেস।",
-  "Make intelligence useful.": "AI যেন সত্যিই কাজে আসে।",
-  "Streamed conversations, purposeful model routing, and context that makes the next response better.":
-    "স্ট্রিমিং চ্যাট, কাজ অনুযায়ী মডেল নির্বাচন ও প্রাসঙ্গিক উত্তর দিতে কথোপকথনের কনটেক্সট।",
-  "Connect the moving parts.": "প্রতিটি অংশকে যুক্ত করা।",
-  "API integrations, persistent WebSocket connections, and signed authentication for connected products.":
-    "API ইন্টিগ্রেশন, স্থায়ী WebSocket সংযোগ ও সাইন করা টোকেনের মাধ্যমে অথেনটিকেশন।",
-  "Give the product a foundation.": "প্রোডাক্টের নির্ভরযোগ্য ভিত্তি।",
-  "Relational data, Redis caching, atomic writes, and containerized cloud deployments.":
-    "রিলেশনাল ডেটা, Redis ক্যাশিং, অ্যাটমিক রাইট ও ক্লাউডে কনটেইনার ডিপ্লয়মেন্ট।",
-  "SELECTED WORK": "নির্বাচিত কাজ",
-  "Built for people.": "মানুষের প্রয়োজনে তৈরি।",
-  "Backed by engineering.": "ভিত্তিতে ইঞ্জিনিয়ারিং।",
-  "Published mobile apps, healthcare, payments,":
-    "প্রকাশিত মোবাইল অ্যাপ, স্বাস্থ্যসেবা, পেমেন্ট",
-  "and the systems that connect them.": "ও সেগুলোকে যুক্ত করা সিস্টেম।",
   "Filter projects": "প্রজেক্ট বাছাই করুন",
   "All work": "সব কাজ",
   "Published apps": "প্রকাশিত অ্যাপ",
   "Platforms & systems": "প্ল্যাটফর্ম ও সিস্টেম",
-  "Explore the build, not just the cover.":
-    "প্রতিটি প্রজেক্টের কাজ ও অভিজ্ঞতা জানুন।",
   "Read about": "বিস্তারিত দেখুন:",
-  "ONUBOT / PRODUCT SCREENS": "ONUBOT / অ্যাপের স্ক্রিন",
-  "PUBLISHED ON GOOGLE PLAY": "GOOGLE PLAY-তে প্রকাশিত",
-  "FLUTTER / LEAD ENGINEER": "FLUTTER / লিড ইঞ্জিনিয়ার",
   "English & Bangla": "ইংরেজি ও বাংলা",
-  "Medical documents": "মেডিকেল ডকুমেন্ট",
-  "Doctor consultations": "ডাক্তারের পরামর্শ",
-  "Explore the app": "অ্যাপটি দেখুন",
-  "View project & screenshots": "প্রজেক্ট ও স্ক্রিনশট দেখুন",
-  "Featured by AnchorBlock": "AnchorBlock-এর প্রোডাক্ট শোকেসে",
   "Healthcare · Mobile & applied AI": "স্বাস্থ্যসেবা · মোবাইল ও অ্যাপ্লাইড AI",
-  "Health conversations, medical reports, and consultations — connected in one app.":
-    "স্বাস্থ্যবিষয়ক কথোপকথন, মেডিকেল রিপোর্ট ও ডাক্তারের পরামর্শ—এক অ্যাপে।",
   "Full-stack Engineer · AnchorBlock": "ফুল-স্ট্যাক ইঞ্জিনিয়ার · AnchorBlock",
   "An AI-assisted healthcare app bringing together English and Bangla health conversations, prescription and report uploads, doctor discovery, appointments, and video consultations. Patient and doctor workflows connect everyday questions, visits, and medical documents in one mobile experience.":
     "AI-সহায়ক স্বাস্থ্যসেবা অ্যাপ। এতে বাংলা ও ইংরেজিতে স্বাস্থ্যবিষয়ক কথা বলা, প্রেসক্রিপশন ও রিপোর্ট আপলোড, ডাক্তার খোঁজা, অ্যাপয়েন্টমেন্ট এবং ভিডিও কনসালটেশন করা যায়। রোগী ও ডাক্তারের কাজগুলো একই মোবাইল অভিজ্ঞতায় যুক্ত।",
@@ -141,17 +137,6 @@ export const bangla: Record<string, string> = {
     "এক্সিকিউশন মনিটরিং, ত্রুটি ট্র্যাকিং ও রেসপন্স টাইম রিপোর্টিং নিয়ে কাজ করেছি।",
   "Supported a platform built with Python, Appium, React, TypeScript / NestJS, and Docker.":
     "Python, Appium, React, TypeScript / NestJS ও Docker-এ তৈরি প্ল্যাটফর্মে সাপোর্ট দিয়েছি।",
-  "Everyday wallet": "প্রতিদিনের ওয়ালেট",
-  "MADE TO MOVE": "সহজ লেনদেন",
-  "A better way to move.": "লেনদেন আরও সহজ।",
-  "Mobile. Connected. Considered.": "মোবাইল। সংযুক্ত। যত্নে তৈরি।",
-  "INTERFACE CONCEPT": "ইন্টারফেসের ধারণামূলক ভিজ্যুয়াল",
-  "ILLUSTRATIVE SYSTEM VIEW": "সিস্টেমের ধারণামূলক ভিজ্যুয়াল",
-  "Listening for events": "ইভেন্টের অপেক্ষায়",
-  "Mobile session connected": "মোবাইল সেশন সংযুক্ত",
-  "Execution trace recorded": "এক্সিকিউশন ট্রেস সংরক্ষিত",
-  "OBSERVE. UNDERSTAND. MAINTAIN.": "পর্যবেক্ষণ। বিশ্লেষণ। রক্ষণাবেক্ষণ।",
-  "automation / observer": "অটোমেশন / পর্যবেক্ষণ",
   "Close project details": "প্রজেক্টের বিস্তারিত বন্ধ করুন",
   "A CLOSER LOOK": "কাছ থেকে দেখুন",
   "Product screenshots": "অ্যাপের স্ক্রিনশট",
@@ -242,65 +227,14 @@ export const bangla: Record<string, string> = {
     "বাংলা, হিন্দি, ইংরেজি ও উর্দুর অপশনসহ 99 Names of Allah-এর প্রকাশিত ভাষা বাছাই স্ক্রিন",
   "Published 99 Names of Allah welcome screen":
     "99 Names of Allah-এর প্রকাশিত স্বাগত স্ক্রিন",
-  "WHAT I BRING": "আমার দক্ষতা",
-  "A whole-product": "পুরো প্রোডাক্ট নিয়ে",
-  "way of thinking.": "কাজের ভাবনা।",
-  "From what someone taps": "ব্যবহারকারীর একটি ট্যাপ থেকে",
-  "to what happens behind it.": "পেছনের প্রতিটি সিস্টেম পর্যন্ত।",
-  "Interfaces that feel right.": "স্বচ্ছন্দ ইন্টারফেস।",
-  "Responsive experiences, predictable state, and attention to the details people actually feel.":
-    "রেসপনসিভ অভিজ্ঞতা, সুসংগঠিত স্টেট এবং ব্যবহারকারীর চোখে পড়ে এমন খুঁটিনাটিতে মনোযোগ।",
-  "Intelligence with intention.": "প্রয়োজন বুঝে AI।",
-  "Useful AI experiences with model routing, conversation context, evaluation, and data boundaries.":
-    "মডেল রাউটিং, কথোপকথনের কনটেক্সট, মূল্যায়ন ও ডেটার গোপনীয়তা বজায় রেখে AI ফিচার।",
   "Data masking": "সংবেদনশীল তথ্য আড়াল করা",
-  "The systems behind it.": "পেছনের সিস্টেম।",
   "Backend & infrastructure": "ব্যাকএন্ড ও অবকাঠামো",
-  "Real-time services, thoughtful data models, and the infrastructure to bring them into production.":
-    "রিয়েল-টাইম সার্ভিস, সুচিন্তিত ডেটা মডেল এবং প্রোডাকশনে চালানোর অবকাঠামো।",
-  "THE TOOLKIT": "আমার টুলকিট",
-  "Tools I build with.": "যেসব টুলে কাজ করি।",
-  "Chosen for the problem. Connected by architecture.":
-    "প্রয়োজন বুঝে টুল বেছে নিই। আর্কিটেকচার দিয়ে তাদের যুক্ত করি।",
   Mobile: "মোবাইল",
   "Web & services": "ওয়েব ও সার্ভিস",
   "Data & delivery": "ডেটা ও ডেলিভারি",
-  "AI-ASSISTED. HUMAN-DIRECTED.": "AI-এর সহায়তা। নিজের দিকনির্দেশনা।",
-  "Better context. Better building.": "স্পষ্ট কনটেক্সট। উন্নত কাজ।",
-  "1.5 years working with Claude and Codex. I plan the architecture, prepare the project context, and give coding agents a clear direction before implementation.":
-    "প্রায় ১.৫ বছর ধরে Claude ও Codex ব্যবহার করছি। কোড লেখার আগে আর্কিটেকচার পরিকল্পনা করি, প্রজেক্টের কনটেক্সট প্রস্তুত করি এবং কোডিং এজেন্টকে স্পষ্ট দিকনির্দেশনা দিই।",
-  Understand: "প্রয়োজন বোঝা",
-  Architect: "পরিকল্পনা",
-  Build: "তৈরি করা",
-  "Behind the build: JWT authentication, sensitive-data masking, atomic transactions, and CI/CD unit tests.":
-    "ভেতরের ভিত্তি: JWT অথেনটিকেশন, সংবেদনশীল তথ্য আড়াল করা, অ্যাটমিক ট্রানজ্যাকশন ও CI/CD ইউনিট টেস্ট।",
-  "THE PERSON BEHIND THE CODE": "কোডের পেছনের মানুষ",
-  "Curious by nature.": "কৌতূহল থেকে শুরু।",
-  "An engineer by practice.": "অভিজ্ঞতায় ইঞ্জিনিয়ার।",
-  "A LITTLE ABOUT ME": "আমার পরিচয়",
-  "I like making": "ছড়ানো অংশগুলোকে",
-  "the pieces fit.": "একসঙ্গে কাজ করাই।",
-  "I’m a software engineer with 3+ years of experience across mobile applications, full-stack products, and software testing.":
-    "আমি একজন সফটওয়্যার ইঞ্জিনিয়ার। মোবাইল অ্যাপ, ফুল-স্ট্যাক প্রোডাক্ট ও সফটওয়্যার টেস্টিংয়ে ৩ বছরের বেশি অভিজ্ঞতা রয়েছে।",
-  "I enjoy the space between a product idea and a working system: figuring out the architecture, connecting the services, and making the experience feel simple.":
-    "প্রোডাক্টের ভাবনা থেকে কার্যকর সিস্টেম তৈরির কাজটাই উপভোগ করি—আর্কিটেকচার সাজানো, সার্ভিস যুক্ত করা ও ব্যবহার সহজ করে তোলা।",
-  "NOV 2025 — PRESENT": "নভেম্বর ২০২৫ — বর্তমান",
-  "MAR 2023 — APR 2025": "মার্চ ২০২৩ — এপ্রিল ২০২৫",
   "Full-stack Engineer & Software Engineer in Test":
     "ফুল-স্ট্যাক ইঞ্জিনিয়ার ও সফটওয়্যার ইঞ্জিনিয়ার ইন টেস্ট",
   "Software Engineer": "সফটওয়্যার ইঞ্জিনিয়ার",
-  "LET’S CONNECT": "যোগাযোগ করি",
-  "Something in mind?": "কোনো ভাবনা আছে?",
-  "Let’s": "চলুন",
-  "build it.": "তৈরি করি।",
-  "A role, a collaboration, or a thoughtful idea.":
-    "কাজের সুযোগ, একসঙ্গে কাজ বা নতুন কোনো ভাবনা।",
-  "I’d love to hear about it.": "আপনার কথা শুনতে আগ্রহী।",
-  "Say hello": "ইমেইল করুন",
   "Copy email": "ইমেইল কপি করুন",
   "Email copied": "ইমেইল কপি হয়েছে",
-  "Copy isn’t available in this browser. You can select the email above or use “Say hello”.":
-    "এই ব্রাউজারে কপি করা যাচ্ছে না। ওপরের ইমেইলটি সিলেক্ট করুন অথবা ‘ইমেইল করুন’ বেছে নিন।",
-  "Built with care. Available in English & বাংলা.":
-    "যত্নে তৈরি। বাংলা ও ইংরেজিতে।",
 };

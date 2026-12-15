@@ -37,7 +37,7 @@ export function I18nProvider({ children }: { children: ReactNode }) {
   );
   useEffect(() => {
     document.documentElement.lang = locale;
-    document.title = t("Mahim Khan — Full-stack Engineer & Applied AI");
+    document.title = t("Mahim Khan | Software Engineer");
     const description = t(
       "Mahim Khan’s portfolio: published Flutter apps, full-stack engineering, applied AI, and the systems behind them.",
     );

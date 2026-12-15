@@ -12,7 +12,7 @@ export const projects = [
     name: "Onubot",
     category: "Healthcare · Mobile & applied AI",
     description:
-      "Health conversations, medical reports, and consultations — connected in one app.",
+      "A healthcare app with AI chat, medical documents, appointments, and video consultations.",
     role: "Full-stack Engineer · AnchorBlock",
     tags: ["Flutter", "Firebase", "Genkit", "Gemini", "LiveKit"],
     overview:
@@ -22,7 +22,7 @@ export const projects = [
       "Build and integrate backend services using Firebase and TypeScript Cloud Functions.",
       "Contribute AI-assisted experiences with Genkit and Gemini, alongside video consultation workflows with LiveKit.",
     ],
-    link: "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
+    link: "https://play.google.com/store/apps/details, id=com.anchorblock.onubot",
     linkLabel: "View on Google Play",
   },
   {
@@ -30,7 +30,7 @@ export const projects = [
     name: "Muslim Corner",
     category: "Lifestyle · Published Flutter app",
     description:
-      "A daily companion for prayer times, worship tracking, and Zakat calculations.",
+      "Prayer schedules, worship tracking, and a Zakat calculator in one Flutter app.",
     role: "Lead Engineer · AgileCrafts LTD",
     tags: ["Flutter", "Firebase", "PHP", "MySQL"],
     overview:
@@ -40,7 +40,7 @@ export const projects = [
       "Delivered Flutter experiences for daily religious practices, prayer schedules, and Zakat workflows.",
       "Worked with Flutter, Firebase, PHP, and MySQL across the application stack.",
     ],
-    link: "https://play.google.com/store/apps/details?id=com.agilecrafts.muslimcorner",
+    link: "https://play.google.com/store/apps/details, id=com.agilecrafts.muslimcorner",
     linkLabel: "View on Google Play",
   },
   {
@@ -48,7 +48,7 @@ export const projects = [
     name: "Memorizing 99 Names of Allah",
     category: "Education · Published Flutter app",
     description:
-      "An approachable way to learn, practice, and remember the 99 Names of Allah.",
+      "A multilingual Flutter app for learning and practicing the 99 Names of Allah.",
     role: "Lead Engineer · AgileCrafts LTD",
     tags: ["Flutter", "Dart", "Localization"],
     overview:
@@ -58,7 +58,7 @@ export const projects = [
       "Built learning experiences covering names, meanings, audio playback, practice, and self-assessment.",
       "Delivered a localized mobile experience for learners using different languages.",
     ],
-    link: "https://play.google.com/store/apps/details?id=com.agilecrafts.memorizing_99_names_of_allah",
+    link: "https://play.google.com/store/apps/details, id=com.agilecrafts.memorizing_99_names_of_allah",
     linkLabel: "View on Google Play",
   },
   {
@@ -66,7 +66,7 @@ export const projects = [
     name: "Digital payments",
     category: "Fintech · Full-stack engineering",
     description:
-      "Connecting mobile interfaces with the systems that move money.",
+      "Authentication, identity verification, wallets, and transfer workflows for mobile and web.",
     role: "Full-stack Engineer",
     tags: ["Flutter", "FastAPI", "PostgreSQL", "Docker"],
     overview:
@@ -81,10 +81,10 @@ export const projects = [
   },
   {
     id: "automation",
-    name: "Automation, observed",
+    name: "USSD & mobile automation",
     category: "Financial services · Reliability",
     description:
-      "Keeping USSD and mobile automation visible, measurable, and running.",
+      "Maintenance and monitoring for existing USSD and mobile-app automation services.",
     role: "Maintenance Engineer",
     tags: ["Python", "Appium", "NestJS", "React"],
     overview:
@@ -124,7 +124,7 @@ export const onubotShowcase = {
     { label: "AnchorBlock", url: "https://www.anchorblock.ai/#products" },
     {
       label: "Google Play",
-      url: "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
+      url: "https://play.google.com/store/apps/details, id=com.anchorblock.onubot",
     },
   ],
   features: [
@@ -152,7 +152,7 @@ export const onubotShowcase = {
       src: "/projects/onubot/anchorblock-product.webp",
       thumbnail: "/projects/onubot/anchorblock-product.webp",
       fullSize: "/projects/onubot/anchorblock-product.png",
-      title: "The connected care experience",
+      title: "Onubot product screens",
       alt: "Onubot health assistant, doctor profile, and prescription screens published by AnchorBlock",
       credit: "AnchorBlock product showcase",
       source: "https://www.anchorblock.ai/#products",
@@ -167,7 +167,7 @@ export const onubotShowcase = {
       alt: "Published Onubot welcome screen showing English and Bangla language selection",
       credit: "Onubot on Google Play",
       source:
-        "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
+        "https://play.google.com/store/apps/details, id=com.anchorblock.onubot",
       width: 1080,
       height: 1920,
     },
@@ -179,7 +179,7 @@ export const onubotShowcase = {
       alt: "Published Onubot chat screen with health topics and a message composer",
       credit: "Onubot on Google Play",
       source:
-        "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
+        "https://play.google.com/store/apps/details, id=com.anchorblock.onubot",
       width: 1080,
       height: 1920,
     },
@@ -191,7 +191,7 @@ export const onubotShowcase = {
       alt: "Published Onubot document library with reports and prescriptions",
       credit: "Onubot on Google Play",
       source:
-        "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
+        "https://play.google.com/store/apps/details, id=com.anchorblock.onubot",
       width: 1080,
       height: 1920,
     },
@@ -203,7 +203,7 @@ export const onubotShowcase = {
       alt: "Published Onubot settings screen with dark mode, text size, and language options",
       credit: "Onubot on Google Play",
       source:
-        "https://play.google.com/store/apps/details?id=com.anchorblock.onubot",
+        "https://play.google.com/store/apps/details, id=com.anchorblock.onubot",
       width: 1080,
       height: 1920,
     },
@@ -235,7 +235,7 @@ function storeScreen(
     title,
     alt,
     credit: "Published screenshot · Google Play",
-    source: `https://play.google.com/store/apps/details?id=${appId}`,
+    source: `https://play.google.com/store/apps/details, id=${appId}`,
     width: 864,
     height: 1920,
   };
@@ -248,7 +248,7 @@ export const projectShowcases: Partial<Record<Project["id"], ProjectShowcase>> =
       sources: [
         {
           label: "Google Play",
-          url: "https://play.google.com/store/apps/details?id=com.agilecrafts.muslimcorner",
+          url: "https://play.google.com/store/apps/details, id=com.agilecrafts.muslimcorner",
         },
       ],
       features: [
@@ -300,7 +300,7 @@ export const projectShowcases: Partial<Record<Project["id"], ProjectShowcase>> =
       sources: [
         {
           label: "Google Play",
-          url: "https://play.google.com/store/apps/details?id=com.agilecrafts.memorizing_99_names_of_allah",
+          url: "https://play.google.com/store/apps/details, id=com.agilecrafts.memorizing_99_names_of_allah",
         },
       ],
       features: [
@@ -341,7 +341,7 @@ export const projectShowcases: Partial<Record<Project["id"], ProjectShowcase>> =
         storeScreen(
           "allah-names",
           1,
-          "A focused learning experience",
+          "Welcome screen",
           "Published 99 Names of Allah welcome screen",
           "com.agilecrafts.memorizing_99_names_of_allah",
         ),
@@ -351,10 +351,9 @@ export const projectShowcases: Partial<Record<Project["id"], ProjectShowcase>> =
 
 export const expertise = [
   {
-    title: "Interfaces that feel right.",
     label: "Mobile & web",
     description:
-      "Responsive experiences, predictable state, and attention to the details people actually feel.",
+      "Flutter applications with Riverpod and BLoC, efficient widget rebuilds, and Dart isolates. React and Next.js for web interfaces.",
     tags: [
       "Flutter / Dart",
       "Riverpod / BLoC",
@@ -364,10 +363,9 @@ export const expertise = [
     kind: "mobile",
   },
   {
-    title: "Intelligence with intention.",
     label: "Applied AI",
     description:
-      "Useful AI experiences with model routing, conversation context, evaluation, and data boundaries.",
+      "Gemini and DeepSeek routing, Genkit chat streaming, conversation context, and sensitive-data masking. LangSmith evaluation and Langfuse monitoring.",
     tags: [
       "Gemini / DeepSeek",
       "Firebase Genkit",
@@ -377,10 +375,9 @@ export const expertise = [
     kind: "ai",
   },
   {
-    title: "The systems behind it.",
     label: "Backend & infrastructure",
     description:
-      "Real-time services, thoughtful data models, and the infrastructure to bring them into production.",
+      "TypeScript cloud functions, Django and Node.js APIs, JWT authentication, and WebSockets. PostgreSQL transactions, Redis caching, and AWS containers.",
     tags: [
       "Node.js / TypeScript",
       "Django / FastAPI",

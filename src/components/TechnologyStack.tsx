@@ -35,11 +35,7 @@ export function TechnologyStack() {
   return (
     <section className="technology-section" aria-labelledby="toolkit-title">
       <div className="toolkit-heading">
-        <div>
-          <span className="eyebrow">{t("THE TOOLKIT")}</span>
-          <h3 id="toolkit-title">{t("Tools I build with.")}</h3>
-        </div>
-        <p>{t("Chosen for the problem. Connected by architecture.")}</p>
+        <h3 id="toolkit-title">{t("Tools & technologies")}</h3>
       </div>
       <div className="technology-groups">
         {groups.map((group) => (
