@@ -8,7 +8,9 @@ Live at [mahim-khan-portfolio.vercel.app](https://mahim-khan-portfolio.vercel.ap
 
 Source code: [Mahim-Khan/mahim-khan-portfolio](https://github.com/Mahim-Khan/mahim-khan-portfolio).
 
-Vercel project: [mahim-0b73 / mahim-khan-portfolio](https://vercel.com/mahim-0b73/mahim-khan-portfolio). This local folder is linked to that project. To publish updates from this folder:
+Vercel project: [mahim-0b73 / mahim-khan-portfolio](https://vercel.com/mahim-0b73/mahim-khan-portfolio). GitHub integration is connected: pushes to `main` automatically trigger production deployments.
+
+This local folder is also linked to that project. To publish directly from this folder using the CLI:
 
 ```sh
 npx vercel --prod --scope mahim-0b73
